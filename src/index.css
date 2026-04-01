@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .animate-in {
+    animation-fill-mode: both;
+  }
+  .slide-in-from-top {
+    animation-name: slideinfromtop;
+    animation-duration: 300ms;
+  }
+  .slide-in-from-bottom {
+    animation-name: slideinfrombottom;
+  }
+  .duration-300 {
+    animation-duration: 300ms;
+  }
+  .duration-1500 {
+    animation-duration: 1500ms;
+  }
+  .delay-400 {
+    animation-delay: 400ms;
+  }
+  .delay-500 {
+    animation-delay: 500ms;
+  }
+  .delay-700 {
+    animation-delay: 700ms;
+  }
+}
+
+@keyframes slideinfromtop {
+  from {
+    opacity: 0;
+    transform: translateY(-1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideinfrombottom {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
